@@ -46,7 +46,7 @@ export default function Footer() {
             {[
               { icon: FaGithub, href: 'https://github.com/NitinMor1', label: 'GitHub' },
               { icon: FaLinkedin, href: 'https://www.linkedin.com/in/nitin-mor-4a22882b7/', label: 'LinkedIn' },
-              { icon: FaEnvelope, href: 'mailto:hello@example.com', label: 'Email' },
+              { icon: FaEnvelope, href: 'mailto:nitinnitin29895@gmail.com', label: 'Email' },
             ].map((social, i) => (
               <a
                 key={i}
@@ -64,7 +64,7 @@ export default function Footer() {
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 border-t border-foreground/5">
           <p className="text-foreground/40 text-sm text-center">
-            © {new Date().getFullYear()} Portfolio. Built with Next.js, Tailwind CSS &amp; Framer Motion.
+            © 2026 Nitin Mor · Built with Next.js, Tailwind CSS &amp; Framer Motion
           </p>
           <motion.button
             onClick={scrollToTop}

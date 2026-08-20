@@ -214,10 +214,13 @@ export default function Hero() {
                 className="relative w-72 h-72 rounded-full glass-card flex items-center justify-center border-2 border-accent/30 shadow-[0_0_60px_rgba(59,130,246,0.25)] overflow-hidden"
               >
                 <div className="absolute inset-0 bg-gradient-to-br from-accent/20 via-purple-500/10 to-transparent" />
-                <div className="relative z-10 text-center">
-                  <div className="text-7xl font-heading font-extrabold text-gradient">NM</div>
-                  <div className="text-foreground/50 text-sm mt-2 font-medium">Nitin Mor</div>
-                </div>
+                
+                {/* Photo */}
+                <img 
+                  src="https://github.com/NitinMor1.png" 
+                  alt="Nitin Mor" 
+                  className="w-full h-full object-cover relative z-10 p-2 rounded-full"
+                />
                 {/* Shimmer */}
                 <motion.div
                   className="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent -skew-x-12"
