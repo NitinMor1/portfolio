@@ -217,7 +217,7 @@ export default function Hero() {
                 
                 {/* Photo */}
                 <img 
-                  src="https://avatars.githubusercontent.com/u/165056605?v=4" 
+                  src="/profile.png" 
                   alt="Nitin Mor" 
                   className="w-full h-full object-cover relative z-10 p-2 rounded-full"
                 />
